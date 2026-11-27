@@ -1,0 +1,291 @@
+*{
+    background-color: ghostwhite;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: ghostwhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.new {
+    background-color: #ad35fc;
+    color: ghostwhite;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+
+.header {
+    background-color: ghostwhite;
+    padding: 10px 20px;
+}
+
+.header div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header h1 {
+    font-size: 45px;
+    color: black;
+}
+
+.header h1 span {
+    color: #ad35fc;
+}
+
+.header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.header nav a:hover {
+    color: #ad35fc;
+}
+
+
+
+.hero{
+    align-items: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 20px;
+    padding-top: 50px;
+    background-image: url('images/itachi.jpg');
+    background-repeat: no-repeat;
+    min-height: 200px;
+}
+
+.hero div{
+   border: #ad35fc solid 2px;
+   display: inline-block;
+   border-radius: 5px;
+   background-color: transparent;
+}
+
+.hero div h3{
+    display: inline-block;
+    margin: 4px;
+    color: rgba(237, 47, 78, 0.769);
+    background-color: transparent;
+    font-weight: 1000;
+}
+
+.hero h1{
+    font-size: 50px;
+    font-style: italic;
+    font-weight: 900;
+    background-color: transparent;
+    color: aliceblue;
+}
+
+.hero h1 span{
+    color: #ad35fc;
+    background-color: transparent;
+}
+
+.hero p{
+    color: white;
+    background-color: transparent;
+}
+
+.footer {
+    background-color: white;
+    padding: 35px 30px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.footer-brand h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.footer-brand h1 span {
+    color: #ad35fc;
+}
+
+.footer-brand p {
+    margin-bottom: 15px;
+    max-width: 350px;
+}
+
+.footer a {
+    display: inline-block;
+    color: #222;
+    text-decoration: none;
+    margin-right: 12px;
+    margin-bottom: 10px;
+}
+
+.footer a:hover {
+    color: #ad35fc;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h3 {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    margin: 0;
+}
+
+.copyright {
+    background-color: #15121e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin: 0 -30px;
+}
+
+.copyright p {
+    background-color: transparent;
+}
+
+
+
+.shop {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 35px;
+    padding: 50px 30px;
+    background-color: #f8f8fc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sidebar div {
+    margin-bottom: 35px;
+}
+
+.sidebar h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.sidebar p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.sidebar p:hover {
+    color: #ad35fc;
+}
+
+.sidebar input {
+    accent-color: #ad35fc;
+    margin-bottom: 15px;
+}
+
+.sidebar label {
+    font-size: 14px;
+    color: #555;
+}
+
+.shop button {
+    background-color: #ad35fc;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.shop button:hover {
+    background-color: #8420c5;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px 18px;
+    align-content: start;
+}
+
+
+.container div {
+    background-color: white;
+    padding: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+    min-width: 0;
+    transition: transform 0.3s ease;
+}
+
+.container  div:hover {
+    transform: translateY(-5px);
+}
+
+
+.container div img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 7px;
+    background-color: #f4f4f6;
+    transition: transform 0.3s ease;
+}
+
+.container div img:hover {
+    transform: scale(1.05);
+}
+
+
+.container div h3 {
+    font-size: 16px;
+    color: #171717;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+
+.container div p {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+
+.container div button {
+    width: 100%;
+    background-color: #ad35fc;
+    color: white;
+    border: none;
+    padding: 11px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.container div button:hover {
+    background-color: #8420c5;
+}

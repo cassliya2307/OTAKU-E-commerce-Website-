@@ -1,0 +1,260 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: ghostwhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.new {
+    background-color: #ad35fc;
+    color: ghostwhite;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+
+.header {
+    background-color: ghostwhite;
+    padding: 10px 20px;
+}
+
+.header div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header h1 {
+    font-size: 45px;
+    color: black;
+}
+
+.header h1 span {
+    color: #ad35fc;
+}
+
+.header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.header nav a:hover {
+    color: #ad35fc;
+}
+
+
+.hero {
+    background-image:
+        linear-gradient(rgba(10, 8, 20, 0.65),
+                        rgba(10, 8, 20, 0.65)),
+        url("images/akatsuki.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+}
+
+.hero-content {
+    color: ghostwhite;
+}
+
+.hero-content h3 {
+    display: inline-block;
+    border: 2px solid #ad35fc;
+    border-radius: 20px;
+    padding: 5px 18px;
+    margin-bottom: 15px;
+    background-color: transparent;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 span {
+    color: #ad35fc;
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+
+
+.story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 50px 35px;
+    background-color: ghostwhite;
+}
+
+.story-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.story-content h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #171717;
+}
+
+.story-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 18px;
+}
+
+.story-content a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ad35fc;
+    color: ghostwhite;
+    padding: 13px 22px;
+    border-radius: 25px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.story-content a:hover {
+    background-color: #8420c5;
+}
+
+
+.mission {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    background-color: rgb(238, 211, 246);
+    padding: 30px;
+    margin: 0 30px 40px;
+    border-radius: 12px;
+}
+
+.mission-text {
+    flex: 2;
+}
+
+.mission-text h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.mission-text p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.values {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.values div {
+    text-align: center;
+    border-left: 1px solid #c6a4e5;
+    padding: 5px 15px;
+}
+
+.values h2 {
+    font-size: 35px;
+    color: #ad35fc;
+    margin-bottom: 8px;
+}
+
+.values p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.footer {
+    background-color: ghostwhite;
+    padding: 35px 30px 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.footer-brand h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.footer-brand h1 span {
+    color: #ad35fc;
+}
+
+.footer-brand p {
+    margin-bottom: 15px;
+    max-width: 350px;
+}
+
+.footer a {
+    display: inline-block;
+    color: #222;
+    text-decoration: none;
+    margin-right: 12px;
+    margin-bottom: 10px;
+}
+
+.footer a:hover {
+    color: #ad35fc;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h3 {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    margin: 0;
+}
+
+.copyright {
+    background-color: #15121e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin: 0 -30px;
+}
+
+.copyright p {
+    background-color: transparent;
+}
+
